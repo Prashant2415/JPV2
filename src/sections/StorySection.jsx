@@ -4,7 +4,7 @@ const stories = [
   "When I first saw you on the mountain top, the world paused for a moment.",
   "When we officially met for the first time, it felt familiar and meant to be.",
   "On 31st December, We celebrated our first New Year Together",
-  "And on 24th February, another surprise — another forever memory."
+  "And on 24th January, another surprise — another forever memory."
 ];
 
 export default function StorySection() {
