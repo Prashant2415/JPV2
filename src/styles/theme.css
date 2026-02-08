@@ -1,0 +1,15 @@
+:root {
+  --bg: #fff0f5;
+  --text: #3b1f2b;
+  --heading: #b1124c;
+  --card: #ffffff;
+  --accent: #ff4d6d;
+}
+
+[data-theme="dark"] {
+  --bg: #120a0f;
+  --text: #fbe4ec;
+  --heading: #ff7aa2;
+  --card: #1e1217;
+  --accent: #ff4d6d;
+}
